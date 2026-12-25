@@ -879,6 +879,7 @@
 #define MSI_RTX4070S_GAMING_X_SLIM_MLG_SUB_DEV                  0xE134
 #define MSI_RTX4070TI_GAMING_X_TRIO_SUB_DEV                     0x5132
 #define MSI_RTX4070TI_GAMING_X_SLIM_WHITE_SUB_DEV               0xE132
+#define MSI_RTX4070TI_GAMING_X_SLIM_SUB_DEV                     0xE130
 #define MSI_RTX4070TI_GAMING_X_TRIO_WHITE_SUB_DEV               0x5139
 #define MSI_RTX4070TI_SUPRIM_X_TRIO_SUB_DEV                     0x5133
 #define MSI_RTX4070TIS_GAMING_SLIM_SUB_DEV                      0xE130
